@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# MediaPipe model file (large binary — download separately)
+*.task
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
